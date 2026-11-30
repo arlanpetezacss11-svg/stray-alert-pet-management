@@ -1,4 +1,4 @@
-const API = "https://stray-alert-pet-management.vercel.app/api";
+const API = "https://stray-alert-pet-management-c7db.vercel.app/api";
 
 async function request(path, options = {}) {
   const res = await fetch(`${API}${path}`, {
