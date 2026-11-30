@@ -4,13 +4,12 @@ A full-stack CRUD web app for the `pets` table from the Stray Alert database pro
 
 ## Live URL
 
-<!-- Add the Vercel client URL here after deployment -->
-_TBD_
+https://your-app.vercel.app
 
 ## Team
 
-<!-- Add member names and roles here -->
-_TBD_
+- Arlan — frontend and backend
+- Noel — database and documentation
 
 ## Major table: `pets`
 
@@ -134,5 +133,6 @@ Open `http://localhost:5173`.
 
 ## Screenshots
 
-<!-- Add screenshots of list, form, and mobile view before submitting -->
-_TBD_
+![Pet list](screenshot/List_Page.png)
+![Pet form](screenshot/Form_Page.png)
+![Mobile view](screenshot/Mobile_View.png)
