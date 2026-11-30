@@ -1,4 +1,4 @@
-const API = (import.meta.env.VITE_API_URL || "http://localhost:3000") + "/api";
+const API = "https://stray-alert-pet-management.vercel.app/api";
 
 async function request(path, options = {}) {
   const res = await fetch(`${API}${path}`, {
